@@ -1,12 +1,15 @@
 class Solution {
     public int missingNumber(int[] nums) {
         int i = 0;
+        int xor1 = 0;
+        int xor2 = 0;
         int n = nums.length;
-        int sum1 = 0;
-        int sum = n * (n+1) / 2;
-        for(i = 0;i<n;i++) {
-            sum1 += nums[i];
+        for(i=1;i<=n;i++) {
+            xor1 ^= i;
         }
-        return sum - sum1;
+        for(int j = 0;j<n;j++) {
+            xor2 ^= nums[j];
+        }
+        return xor1^xor2;
     }
 }
