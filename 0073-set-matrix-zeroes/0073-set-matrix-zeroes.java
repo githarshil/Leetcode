@@ -1,34 +1,21 @@
 class Solution {
     public void setZeroes(int[][] matrix) {
-        for( int i = 0 ; i<matrix.length;i++) {
-            for(int j = 0; j< matrix[i].length;j++) {
-
-            if(matrix[i][j] == 0) {
-                markRow(i,matrix);
-                markCol(j,matrix);
-            }
+        int[] row = new int[matrix.length];
+        int[] col = new int[matrix[0].length];
+        for(int i = 0;i<matrix.length;i++) {
+            for(int j = 0;j<matrix[i].length;j++) {
+                if(matrix[i][j] == 0) {
+                    row[i] = 1;
+                    col[j] = 1;
+                }
             }
         }
         for(int i = 0;i<matrix.length;i++) {
             for(int j = 0;j<matrix[i].length;j++) {
-                if(matrix[i][j] == 99) {
+                if(row[i] == 1 || col[j] == 1) {
                     matrix[i][j] = 0;
                 }
             }
         }
     }
-    public void markRow(int i, int[][] matrix) {
-        for(int j = 0;j<matrix[i].length;j++) {
-            if(matrix[i][j] != 0) {
-                matrix[i][j] = 99;
-            }
-        }
-    }
-    public void markCol(int j, int[][] matrix) {
-        for(int i = 0;i<matrix.length;i++) {
-            if(matrix[i][j] != 0) {
-                matrix[i][j] = 99;
-            }
-        }
-    }
-}
+} 
