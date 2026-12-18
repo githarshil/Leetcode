@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/githarshil/Leetcode/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2239-find-closest-number-to-zero](https://github.com/githarshil/Leetcode/tree/master/2239-find-closest-number-to-zero) |
 | [2404-most-frequent-even-element](https://github.com/githarshil/Leetcode/tree/master/2404-most-frequent-even-element) |
+| [2501-longest-square-streak-in-an-array](https://github.com/githarshil/Leetcode/tree/master/2501-longest-square-streak-in-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/githarshil/Leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/githarshil/Leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2643-row-with-maximum-ones](https://github.com/githarshil/Leetcode/tree/master/2643-row-with-maximum-ones) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/githarshil/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/githarshil/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/githarshil/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2501-longest-square-streak-in-an-array](https://github.com/githarshil/Leetcode/tree/master/2501-longest-square-streak-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/githarshil/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/githarshil/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/githarshil/Leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [2501-longest-square-streak-in-an-array](https://github.com/githarshil/Leetcode/tree/master/2501-longest-square-streak-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -325,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/githarshil/Leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/githarshil/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2404-most-frequent-even-element](https://github.com/githarshil/Leetcode/tree/master/2404-most-frequent-even-element) |
+| [2501-longest-square-streak-in-an-array](https://github.com/githarshil/Leetcode/tree/master/2501-longest-square-streak-in-an-array) |
 | [2661-first-completely-painted-row-or-column](https://github.com/githarshil/Leetcode/tree/master/2661-first-completely-painted-row-or-column) |
 | [3668-restore-finishing-order](https://github.com/githarshil/Leetcode/tree/master/3668-restore-finishing-order) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/githarshil/Leetcode/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -417,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/githarshil/Leetcode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/githarshil/Leetcode/tree/master/0877-stone-game) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/githarshil/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [2501-longest-square-streak-in-an-array](https://github.com/githarshil/Leetcode/tree/master/2501-longest-square-streak-in-an-array) |
 ## Recursion
 |  |
 | ------- |
