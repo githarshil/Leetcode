@@ -11,17 +11,15 @@
 class Solution {
     public ListNode reverseList(ListNode head) {
         ListNode temp = head;
-        Stack<Integer> st = new Stack<>();
+        // ListNode dummy = new ListNode(0,head);
+        ListNode prev = null;
+        ListNode front = head;
         while(temp!=null) {
-            st.push(temp.val);
-            temp = temp.next;
+            front = temp.next;
+            temp.next = prev;
+            prev = temp;
+            temp = front;
         }
-        temp = head;
-        while(temp!=null) {
-            temp.val = st.peek();
-            st.pop();
-            temp = temp.next;
-        }
-        return head;
+        return prev;
     }
 }
